@@ -1,0 +1,11 @@
+[build]
+  publish = "."
+  command = "echo 'Static site - no build required'"
+
+[[redirects]]
+  from = "/*"
+  to = "/nexora-technologies.html"
+  status = 200
+
+[context.production]
+  environment = { NETLIFY_NEXT_PLUGIN_SKIP = "true" }
